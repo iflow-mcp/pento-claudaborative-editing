@@ -1,5 +1,5 @@
 {
-	"name": "claudaborative-editing",
+	"name": "@iflow-mcp/pento-claudaborative-editing",
 	"version": "0.2.0",
 	"description": "MCP server for collaborative WordPress post editing via Yjs CRDT",
 	"type": "module",
@@ -10,7 +10,7 @@
 	"sideEffects": false,
 	"author": "Gary Pendergast",
 	"bin": {
-		"claudaborative-editing": "dist/index.js"
+		"iflow-mcp_pento-claudaborative-editing": "dist/index.js"
 	},
 	"files": [
 		"dist"
